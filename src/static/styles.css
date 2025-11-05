@@ -42,6 +42,20 @@ main {
 }
 
 section {
+/* Toolbar styles */
+#activities-toolbar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+#activities-toolbar input,
+#activities-toolbar select {
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
   background-color: white;
   padding: 20px;
   border-radius: 5px;
